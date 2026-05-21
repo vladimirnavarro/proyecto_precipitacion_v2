@@ -1,8 +1,3 @@
-# ============================================================
-#  MÓDULO: funciones.py
-#  Contiene todas las funciones usadas por el programa principal
-# ============================================================
-
 def calcular_total(precipitaciones):
     total = 0
     for valor in precipitaciones:

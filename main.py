@@ -1,8 +1,3 @@
-# ============================================================
-#  ARCHIVO: main.py
-#  Punto de entrada de la aplicación
-# ============================================================
-
 from app import RegistroPrecipitacionApp
 
 
